@@ -2,7 +2,7 @@
 
 There's more to come, but for now the quickest way to start is to grab this source and run things locally in development mode. The following assumes you already have git, node 0.10.x installed.
 
-    $ git clone git@github.com:WFTDA/bouttime.git
+    $ git clone git@github.com:DerbyBoutTime/bouttime.git
     $ cd bouttime
     $ ./setup.sh
 
