@@ -15,5 +15,5 @@ The above will fetch the source, install the necessary dependencies, build the a
 
 #Proposed Designs
 
-[2014v2.1](https://github.com/DerbyBoutTime/bouttime/files/2247587/2014_bouttime_presentation_2_1.pdf)
-[NSO Icons](https://github.com/DerbyBoutTime/bouttime/files/2247595/NSO.Icons.zip)
+* [2014v2.1](https://github.com/DerbyBoutTime/bouttime/files/2247587/2014_bouttime_presentation_2_1.pdf)
+* [NSO Icons](https://github.com/DerbyBoutTime/bouttime/files/2247595/NSO.Icons.zip)
